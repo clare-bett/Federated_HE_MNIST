@@ -1,0 +1,14 @@
+# PyTorch with CUDA 12.4 support
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+torchvision==0.20.1
+
+# Paillier homomorphic encryption
+phe>=1.5.0
+
+# CKKS homomorphic encryption (TenSEAL)
+tenseal>=0.3.14
+
+# Data & utilities
+numpy>=1.21.0
+matplotlib>=3.5.0
